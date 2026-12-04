@@ -39,11 +39,11 @@ def main():
     checks["cross_parameter_split"] = bool(cross and cross.get("status")=="CROSS_PARAMETER_SUPPORT")
 
     # 2) Reference-domain root stability.
-    qdom=load_json("qsigma_domain_root_summary.json")
+    qdom=load_json("qsigma_domain_summary.json")
     checks["reference_split_domain_stability"] = bool(qdom and qdom.get("classification")=="STABLE_SPLIT")
 
     # 3) Independent linearization consistency at the reference point.
-    lin=load_json("split_linearization_summary.json")
+    lin=load_json("critical_split_linearization_summary.json")
     checks["reference_linearization"] = bool(lin and lin.get("classification")=="CONSISTENT_SPLIT")
 
     # 4) Cross-parameter linearization consistency, if generated.
