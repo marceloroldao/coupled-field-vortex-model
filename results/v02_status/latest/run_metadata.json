@@ -1,6 +1,6 @@
 {
   "workflow": "V0.2 Publication Readiness Gate",
-  "run_id": "34316193956",
-  "source_sha": "cd248b1ef608b3a1848fbb4a1437b708d8f592a9",
+  "run_id": "47326873088",
+  "source_sha": "a47bdaadb39b781e910436087d4d4c2d02509b65",
   "ref": "dev/v0.2"
 }

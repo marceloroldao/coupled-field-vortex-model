@@ -2,8 +2,8 @@
   "gate": "V0.2 publication-readiness numerical gate",
   "checks": {
     "cross_parameter_split": true,
-    "reference_split_domain_stability": false,
-    "reference_linearization": false,
+    "reference_split_domain_stability": true,
+    "reference_linearization": true,
     "cross_parameter_linearization": true,
     "qsigma_curvature_numerical_support": true
   },
@@ -14,7 +14,7 @@
     "cross_parameter_linearization",
     "qsigma_curvature_numerical_support"
   ],
-  "numerically_ready_for_literature_audit_and_paper_draft": false,
-  "classification": "INCOMPLETE",
+  "numerically_ready_for_literature_audit_and_paper_draft": true,
+  "classification": "NUMERICALLY_PAPER_READY",
   "important_note": "Passing this gate is not a novelty claim. Publication still requires literature-priority audit, clear uncertainty accounting, and a final reproducibility run from a clean checkout."
 }

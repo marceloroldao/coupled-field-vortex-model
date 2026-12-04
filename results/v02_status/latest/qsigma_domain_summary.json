@@ -1,0 +1,12 @@
+{
+  "converged": 5,
+  "total": 5,
+  "q_inf": 1.2821745509961426,
+  "q_sigma_min": 1.2827787803274846,
+  "q_sigma_max": 1.2827787974862381,
+  "q_sigma_spread": 1.7158753529145088e-08,
+  "delta_q_min": 0.0006042293313419655,
+  "delta_q_max": 0.0006042464900954947,
+  "tail_q_sigma_change": 6.8476335712830405e-12,
+  "classification": "STABLE_SPLIT"
+}

@@ -1,0 +1,8 @@
+{
+  "classification": "CONSISTENT_SPLIT",
+  "best_h": 5e-05,
+  "max_abs_ratio_minus_1": 0.0004019039581921735,
+  "q_sigma_domain_spread": 6.349210046607823e-10,
+  "minimum_abs_split": 0.00060424585517449,
+  "note": "Frozen diagnostic; no finite-n giant-vortex data used."
+}
