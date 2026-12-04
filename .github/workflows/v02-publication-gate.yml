@@ -66,10 +66,12 @@ jobs:
           for f in \
             publication_gate.json \
             critical_splitting.json \
-            qsigma_domain_root_summary.json \
-            split_linearization_summary.json \
+            qsigma_domain_summary.json \
+            critical_split_linearization_summary.json \
             cross_parameter_split_summary.json \
             cross_parameter_linearization_summary.json \
+            qsigma_domain_roots.csv \
+            critical_split_linearization.csv \
             qsigma_curvature_convergence.csv; do
             if [ -f "results/v02_validation/$f" ]; then
               cp "results/v02_validation/$f" "results/v02_status/latest/$f"
